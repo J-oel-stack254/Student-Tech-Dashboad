@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Tech Dashboard</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="sidebar">
+
+      <h2 style="color: indigo;">Student Tech Dashboard</h2>
+
+      <ul>
+        <li>Dashboard</li>
+        <li>Tasks</li>
+        <li>Progress</li>
+        <li>Notes</li>
+      </ul>
+
+    </div>
+
+    <div class="main">
+
+      <div class="header">
+        <h1>Welcome Student </h1>
+        <p>Track your coding journey</p>
+      </div>
+
+      <div class="cards">
+
+        <div class="card">
+          <h3>Completed</h3>
+          <p id="done">0</p>
+        </div>
+
+        <div class="card">
+          <h3>Pending</h3>
+          <p id="pending">0</p>
+        </div>
+
+        <div class="card">
+          <h3>Total Tasks</h3>
+          <p id="total">0</p>
+        </div>
+
+      </div>
+
+      <div class="task-box">
+
+        <h2>Tasks</h2>
+
+        <input
+          type="text"
+          id="taskInput"
+          placeholder="Enter task"
+        >
+
+        <button onclick="addTask()">
+          Add Task
+        </button>
+
+        <ul id="taskList"></ul>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>

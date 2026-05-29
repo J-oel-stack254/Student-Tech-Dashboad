@@ -1,0 +1,31 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: black;
+    color: cornflowerblue;
+}
+
+.container {    
+    display: flex;
+}
+
+.sidebar {
+    width: 220px;
+    background: greenyellow ;
+    height: 100vh;
+    padding :20px;
+}
+
+.sidebar h2 {
+    list-style: none;
+    padding: 0;
+}
+
+.padding ul li {
+    padding:10px;
+    cursor:pointer;
+}
+
+ul {
+    margin-top: 10px;
+}
